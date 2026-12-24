@@ -1,1 +1,0 @@
-export{D as METALS}from"./app-CaRP5_VK.js";

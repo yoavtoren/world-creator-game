@@ -1,1 +1,0 @@
-import{O as e}from"./bugs-cell-D3-tmoNO.js";import{i as t,n,o as r,r as i}from"./bugs-pollen-BPqSTj6_.js";var a=e({grain:n,sacs:t,pack:i,special:r},`grain`);export{a as default};
