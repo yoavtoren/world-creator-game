@@ -1,1 +1,0 @@
-import{t as e}from"./beasts-build-CNg-N1M9.js";var t={animal:e};export{t as default};
