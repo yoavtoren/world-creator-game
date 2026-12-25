@@ -1,0 +1,1 @@
+import{t as e}from"./beasts-rept-DMOmIUHZ.js";import{t}from"./beasts-shell-8k7bZA8n.js";import{t as n}from"./beasts-snake-B7IDmg6s.js";var r=new Set([`tortoise`,`giant`,`pond`,`box`,`snap`,`soft`,`sea`]),i={animal:(i,a)=>i.hf?n(i,a):r.has(String(i.as))?t(i,a):e(i,a)};export{i as default};
