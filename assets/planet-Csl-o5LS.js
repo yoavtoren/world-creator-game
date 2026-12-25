@@ -1,0 +1,1 @@
+import{n as e}from"./cosmos-globe-Dgxu6plH.js";var t={make:(t,n)=>e(t,n)};export{t as default};
