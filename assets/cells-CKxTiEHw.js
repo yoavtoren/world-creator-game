@@ -1,1 +1,0 @@
-import{i as e,n as t,r as n}from"./bugs-green-o-Kul5RN.js";import{O as r}from"./bugs-cell-bAfCwlGL.js";import{f as i,h as a,p as o,r as s}from"./bugs-nerve-DuIaXhgW.js";var c=r({nerve:o,sense:a,blood:s,muscle:i,tissue:e,plant:t,part:n},`tissue`);export{c as default};
