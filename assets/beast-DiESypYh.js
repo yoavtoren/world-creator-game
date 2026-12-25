@@ -1,0 +1,1 @@
+import{t as e}from"./beasts-build-B2M3Di17.js";var t={animal:e};export{t as default};
