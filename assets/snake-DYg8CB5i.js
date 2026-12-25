@@ -1,1 +1,0 @@
-import{t as e}from"./beasts-snake-D3o4KAqD.js";var t={animal:e};export{t as default};
