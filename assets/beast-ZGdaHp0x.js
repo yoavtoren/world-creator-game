@@ -1,1 +1,0 @@
-import{t as e}from"./beasts-build-CVfpANaq.js";var t={animal:e};export{t as default};
