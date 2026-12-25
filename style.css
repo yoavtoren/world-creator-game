@@ -1,0 +1,6 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #050914; color: #f6f1e7; font: 18px/1.65 -apple-system, "Segoe UI", system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font: 400 2.4rem/1.1 Georgia, "Times New Roman", serif; margin: 0 0 .4rem; }
+h2 { font: 400 1.45rem/1.2 Georgia, "Times New Roman", serif; color: #ffd79c; margin: 2.2rem 0 .4rem; }
+p, li { color: #dfe2ee; } a { color: #ffd79c; } .muted { color: #b9bfd3; }
