@@ -967,9 +967,7 @@
 "It stays with you":"يبقى معك",
 "Your planet, your name, your emblem and your settings are saved only on this device. There is no account, and we never receive them.":"كوكبك واسمك وشعارك وإعداداتك محفوظة على هذا الجهاز فقط. لا يوجد حساب، ولا تصلنا أبدًا.",
 "Ads":"الإعلانات",
-"A few ads keep the game free. They are served by Unity, which receives technical details about the device in order to show them. Every player is treated as a child, so ads are never personalized and nobody is tracked.":"بضعة إعلانات تبقي اللعبة مجانية. تقدّمها Unity، وتتلقّى تفاصيل تقنية عن الجهاز لتعرضها. يُعامل كل لاعب على أنه طفل، فلا تُخصَّص الإعلانات أبدًا ولا يُتتبَّع أحد.",
 "The app also reads one small settings file from the game’s website. It sends nothing from your planet.":"يقرأ التطبيق أيضًا ملف إعدادات صغيرًا من موقع اللعبة. ولا يرسل شيئًا من كوكبك.",
-"Starting over":"البدء من جديد",
 "Deleting the app deletes everything it saved.":"حذف التطبيق يحذف كل ما حفظه.",
 "Color and scent are an invitation to whoever carries pollen.":"اللون والعطر دعوة لمن ينقل حبوب اللقاح.",
 "A flower is how a plant makes its seeds.":"الزهرة هي وسيلة النبات لصنع بذوره.",
@@ -11221,4 +11219,9 @@
 "Mirror":"مرآة",
 "A mirror flips front and back, not left and right.":"المرآة تعكس الأمام والخلف، لا اليمين واليسار.",
 "Friendly scarecrow":"فزّاعة ودودة",
-"It keeps birds away from the seeds.":"تُبعد الطيور عن البذور."}
+"It keeps birds away from the seeds.":"تُبعد الطيور عن البذور.",
+"Help improve the game":"ساعد في تحسين اللعبة",
+"Anonymous play data: where players get stuck or stop":"بيانات لعب مجهولة: أين يتعثّر اللاعبون أو يتوقّفون",
+"A few ads keep the game free. They are served by Unity, which receives technical details about the device in order to show them. Every player is treated as a child, so ads are never personalized and nobody is followed from one app to another.":"بضعة إعلانات تبقي اللعبة مجانية. تقدّمها Unity، وتتلقّى تفاصيل تقنية عن الجهاز لتعرضها. يُعامل كل لاعب على أنه طفل، فلا تُخصَّص الإعلانات أبدًا ولا يُتتبَّع أحد من تطبيق إلى آخر.",
+"Play data":"بيانات اللعب",
+"The game sends anonymous notes about how it is played: how far players get, which pairs they try, and when they stop. They hold no name, no picture of your planet and no advertising id, and they only help make the game better. PostHog keeps them in Europe. You can turn this off in Settings.":"ترسل اللعبة ملاحظات مجهولة عن طريقة لعبها: إلى أين يصل اللاعبون، وأي أزواج يجرّبون، ومتى يتوقّفون. لا تحوي اسمًا ولا صورة لكوكبك ولا معرّفًا إعلانيًا، وغايتها الوحيدة تحسين اللعبة. تحفظها PostHog في أوروبا. يمكنك إيقاف ذلك من الإعدادات."}

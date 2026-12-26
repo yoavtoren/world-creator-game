@@ -967,9 +967,7 @@
 "It stays with you":"Se queda contigo",
 "Your planet, your name, your emblem and your settings are saved only on this device. There is no account, and we never receive them.":"Tu planeta, nombre, emblema y ajustes se guardan solo en este dispositivo. No hay cuentas y nunca los recibimos.",
 "Ads":"Anuncios",
-"A few ads keep the game free. They are served by Unity, which receives technical details about the device in order to show them. Every player is treated as a child, so ads are never personalized and nobody is tracked.":"Unos pocos anuncios mantienen el juego gratis. Los sirve Unity, que recibe datos técnicos del dispositivo para mostrarlos. A todo jugador se le trata como niño: los anuncios nunca son personalizados y no se rastrea a nadie.",
 "The app also reads one small settings file from the game’s website. It sends nothing from your planet.":"La app también lee un pequeño archivo de ajustes de la web del juego. No envía nada de tu planeta.",
-"Starting over":"Empezar de cero",
 "Deleting the app deletes everything it saved.":"Al borrar la app se borra todo lo que guardó.",
 "Color and scent are an invitation to whoever carries pollen.":"El color y el aroma son una invitación para quien lleva el polen.",
 "A flower is how a plant makes its seeds.":"La flor es la forma en que una planta hace sus semillas.",
@@ -11221,4 +11219,9 @@
 "Mirror":"Espejo",
 "A mirror flips front and back, not left and right.":"El espejo invierte delante y detrás, no izquierda y derecha.",
 "Friendly scarecrow":"Espantapájaros amigo",
-"It keeps birds away from the seeds.":"Mantiene a los pájaros lejos de las semillas."}
+"It keeps birds away from the seeds.":"Mantiene a los pájaros lejos de las semillas.",
+"Help improve the game":"Ayudar a mejorar el juego",
+"Anonymous play data: where players get stuck or stop":"Datos de juego anónimos: dónde se atascan o lo dejan los jugadores",
+"A few ads keep the game free. They are served by Unity, which receives technical details about the device in order to show them. Every player is treated as a child, so ads are never personalized and nobody is followed from one app to another.":"Unos pocos anuncios mantienen el juego gratis. Los sirve Unity, que recibe datos técnicos del dispositivo para mostrarlos. A todo jugador se le trata como niño: los anuncios nunca son personalizados y no se sigue a nadie de una app a otra.",
+"Play data":"Datos de juego",
+"The game sends anonymous notes about how it is played: how far players get, which pairs they try, and when they stop. They hold no name, no picture of your planet and no advertising id, and they only help make the game better. PostHog keeps them in Europe. You can turn this off in Settings.":"El juego envía notas anónimas sobre cómo se juega: hasta dónde llegan los jugadores, qué pares prueban y cuándo lo dejan. No llevan nombre, ni imagen de tu planeta, ni identificador publicitario, y solo sirven para mejorar el juego. PostHog las guarda en Europa. Puedes desactivarlo en Ajustes."}
